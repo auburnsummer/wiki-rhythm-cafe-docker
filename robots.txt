@@ -1,5 +1,7 @@
 User-agent: *
 Disallow: /index.php?
+Disallow: /w/index.php?
+Disallow: /w?
 Disallow: /Special:
 Disallow: /page/Special:
 Crawl-delay: 60
