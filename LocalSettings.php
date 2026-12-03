@@ -203,6 +203,7 @@ wfLoadExtension( 'TemplateStyles' );
 wfLoadExtension( 'TextExtracts' );
 wfLoadExtension( 'TitleBlacklist' );
 wfLoadExtension( 'MobileFrontend' );
+wfLoadExtension( 'CrawlerProtection' );
 
 
 # START CONFIRMEDIT

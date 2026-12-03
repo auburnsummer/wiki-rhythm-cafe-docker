@@ -35,3 +35,9 @@ RUN git clone --depth 1 --branch REL1_43 \
       https://gerrit.wikimedia.org/r/mediawiki/extensions/MobileFrontend \
       /var/www/html/extensions/MobileFrontend
 
+RUN git init /var/www/html/extensions/CrawlerProtection \
+    && git -C /var/www/html/extensions/CrawlerProtection fetch --depth 1 \
+      https://github.com/mywikis/CrawlerProtection.git \
+      973b976bf8b3695fac9c1eb1d6017e2c706bba62 \
+    && git -C /var/www/html/extensions/CrawlerProtection checkout --detach FETCH_HEAD
+
