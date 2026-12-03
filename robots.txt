@@ -5,3 +5,9 @@ Disallow: /w/?
 Disallow: /Special:
 Disallow: /page/Special:
 Crawl-delay: 60
+
+User-agent: Sogou web spider
+Disallow: /
+
+User-agent: Sogou inst spider
+Disallow: /
